@@ -126,17 +126,17 @@ th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
 </section>
 
 <script>
-const KEY='asado-prod-1212-v4';
+const KEY='asado-prod-1212-v5';
 const $=id=>document.getElementById(id);
 const fmt=n=>(n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('es-CL');
 const NOMBRES=['El Subge','Valentin','Duarte','Camila','Nataly','Sabrina','Joseph','Zabala','Nicole','Benjamin','Francisco','Esteban','Gaston','Stiven','Ali','Franco','Paul'];
 let state={asis:17,cuota:14000,meta:238000,people:NOMBRES.map(n=>({n,paid:false})),items:[
   {n:'Quincho',m:40000},
-  {n:'Carne',m:90000},
+  {n:'Carne',m:100000},
   {n:'Choripán y longanizas',m:20000},
   {n:'Bebidas',m:40000},
   {n:'Pan, ensaladas y salsas',m:15000},
-  {n:'Carbón, hielo y otros',m:15000}
+  {n:'Carbón, hielo y otros',m:20000}
 ]};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Array.isArray(s.items))state=s}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
