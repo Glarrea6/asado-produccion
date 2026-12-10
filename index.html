@@ -126,10 +126,10 @@ th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
 </section>
 
 <script>
-const KEY='asado-prod-1212-v10';
+const KEY='asado-prod-1212-v11';
 const $=id=>document.getElementById(id);
 const fmt=n=>(n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('es-CL');
-const PAGADOS=['Valentin','El Subge','Camila','Gaston','Sabrina','Zabala','Joseph','Nataly','Duarte','Paul','Ali','Francisco'];
+const PAGADOS=['Valentin','El Subge','Camila','Gaston','Sabrina','Zabala','Joseph','Nataly','Duarte','Paul','Ali','Francisco','Esteban'];
 const NOMBRES=['El Subge','Valentin','Duarte','Camila','Nataly','Sabrina','Joseph','Zabala','Nicole','Benjamin','Francisco','Esteban','Gaston','Stiven','Ali','Franco','Paul'];
 let state={asis:17,cuota:14000,meta:238000,people:NOMBRES.map(n=>({n,paid:PAGADOS.includes(n)})),items:[
   {n:'Quincho',m:40000},
