@@ -105,7 +105,7 @@ th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
   <div class="card">
     <h2>🔒 Monto fijo a recaudar</h2>
     <label for="meta">Total ($)</label>
-    <input id="meta" type="number" inputmode="numeric" min="0" value="224000">
+    <input id="meta" type="number" inputmode="numeric" min="0" value="210000">
     <p class="note" style="margin:8px 0 0">La cuota se calcula dividiendo este monto por el número de personas de la lista, redondeado hacia arriba al peso.</p>
   </div>
   <div class="hero">
@@ -126,12 +126,12 @@ th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
 </section>
 
 <script>
-const KEY='asado-prod-1212-v14';
+const KEY='asado-prod-1212-v15';
 const $=id=>document.getElementById(id);
 const fmt=n=>(n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('es-CL');
 const PAGADOS=['Valentin','El Subge','Camila','Gaston','Sabrina','Zabala','Joseph','Nataly','Duarte','Paul','Ali','Francisco','Esteban','Benjamin'];
-const NOMBRES=['El Subge','Valentin','Duarte','Camila','Nataly','Sabrina','Joseph','Zabala','Nicole','Benjamin','Francisco','Esteban','Gaston','Stiven','Ali','Paul'];
-let state={asis:16,cuota:14000,meta:224000,people:NOMBRES.map(n=>({n,paid:PAGADOS.includes(n)})),items:[
+const NOMBRES=['El Subge','Valentin','Duarte','Camila','Nataly','Sabrina','Joseph','Zabala','Nicole','Benjamin','Francisco','Esteban','Gaston','Ali','Paul'];
+let state={asis:15,cuota:14000,meta:210000,people:NOMBRES.map(n=>({n,paid:PAGADOS.includes(n)})),items:[
   {n:'Quincho',m:40000},
   {n:'Carne',m:100000},
   {n:'Choripán y longanizas',m:15000},
